@@ -1,0 +1,25 @@
+{
+  "name": "axion-nimbus",
+  "version": "1.0.0",
+  "description": "Axion Nimbus web control plane with Kasm-ready provider architecture",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "axion",
+    "nimbus",
+    "kasm",
+    "desktop"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "pg": "^8.16.0",
+    "uuid": "^11.1.0"
+  }
+}

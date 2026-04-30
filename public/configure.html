@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Configure Desktop - Axion Nimbus</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="ops">
+    <main class="page">
+      <h1>Desktop Creation Wizard</h1>
+      <p class="subtitle">Configure your runtime in under a minute.</p>
+      <form id="wizard" class="glass-card">
+        <label>Name<input name="name" required value="Nimbus Firefox Node" /></label>
+        <label>
+          Region
+          <select name="region">
+            <option>us-east-1</option>
+            <option>eu-west-1</option>
+            <option>ap-southeast-1</option>
+          </select>
+        </label>
+        <label>
+          Profile
+          <select name="profile">
+            <option>balanced</option>
+            <option>burst</option>
+            <option>stealth</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Create Desktop</button>
+      </form>
+      <p id="result"></p>
+      <p><a href="/console.html">Go to Operations Console</a></p>
+    </main>
+    <script src="/scripts/configure.js"></script>
+  </body>
+</html>
